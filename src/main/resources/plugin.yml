@@ -1,0 +1,8 @@
+name: WindLaunchPlugin
+main: com.mod.windlaunch.WindLaunchPlugin
+version: 1.0.0
+description: Handshake plugin for WindLaunch client mod
+api-version: '1.21.8'
+load: STARTUP
+authors:
+  - Carloplayz
