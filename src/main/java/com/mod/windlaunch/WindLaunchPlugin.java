@@ -29,6 +29,7 @@ public class WindLaunchPlugin extends JavaPlugin implements PluginMessageListene
     }
 
     @Override
+    @SuppressWarnings("LoggerStringConcat")
     public void onPluginMessageReceived(String channel, Player player, byte[] message) {
         if (!CHANNEL.equals(channel)) return;
         try {

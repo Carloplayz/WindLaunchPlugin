@@ -1,5 +1,11 @@
 # 🌬️ WindLaunch Plugin
 
+<p align="center">
+  <a href="https://modrinth.com/plugin/windlaunchplugin">
+    <img src="https://img.shields.io/badge/Available%20on-Modrinth-1bd96a?style=for-the-badge&scale=1.5" alt="Available on Modrinth" width="400">
+  </a>
+</p>
+
 The **WindLaunch Plugin** is the server-side counterpart of the **WindLaunch Fabric client mod**.  
 It enables a simple handshake system to let compatible clients know whether they are allowed to use the WindLaunch features on a given server.
 
