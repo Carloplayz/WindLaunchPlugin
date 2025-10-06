@@ -2,7 +2,13 @@
 
 <p align="center">
   <a href="https://modrinth.com/plugin/windlaunchplugin">
-    <img src="https://img.shields.io/badge/Available%20on-Modrinth-1bd96a?style=for-the-badge&scale=1.5" alt="Available on Modrinth" width="400">
+    <img src="https://img.shields.io/badge/Available%20on-Modrinth-1bd96a?style=for-the-badge&logo=modrinth&scale=1.5" alt="Available on Modrinth">
+  </a>
+  <a href="https://modrinth.com/mod/windlaunch">
+    <img src="https://img.shields.io/badge/Client%20Side%20Mod-Modrinth-1bd96a?style=for-the-badge&logo=modrinth&scale=1.5" alt="Client Side Mod Modrinth">
+  </a>
+  <a href="https://github.com/Carloplayz/WindLaunch">
+    <img src="https://img.shields.io/badge/Client%20Side%20Mod-GitHub-181717?style=for-the-badge&logo=github&scale=1.5" alt="Client Side Mod GitHub">
   </a>
 </p>
 
